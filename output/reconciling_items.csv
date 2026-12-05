@@ -1,0 +1,7 @@
+side,category,amount,entry_needed,ref,date,detail
+Bank,"Payment issued, not yet presented",-32400,False,BP-0059 / B0158,2026-12-30,"Rao & Associates, Chartered Accountants RA/NOV/26: in books 30-Dec, cleared by bank 04-Jan-2027"
+Bank,Deposit in transit,405330,False,BR-0063 / B0157,2026-12-31,"Apex Fabricators Pvt Ltd STS/26-27/0287: in books 31-Dec, cleared by bank 02-Jan-2027"
+Books,Duplicate entry in books,574424,True,BP-0038,2026-11-02,BP-0038 repeats BP-0013 (Shree Balaji Tools Distributors SB/09/844); bank shows one transaction
+Books,Customer receipt not recorded,354165,True,B0146,2026-12-28,NEFT CR-WARANGAL AGRO MACHINER-0254 matches open invoice STS/26-27/0254 (Warangal Agro Machinery) to the rupee
+Books,Bank charges not recorded,-1180,True,B0151,2026-12-31,SERVICE CHARGES
+Books,Loan EMI not recorded,-125667,True,B0152,2026-12-31,"LOAN EMI DR: principal 100,000 + interest 25,667 (11% p.a. on 2,800,000)"
