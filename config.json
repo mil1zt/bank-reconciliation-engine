@@ -1,0 +1,14 @@
+{
+  "entity": "Sahyadri Tooling & Supplies Pvt Ltd (fictional)",
+  "account": "Current account (GL 1010)",
+  "period_end": "2026-12-31",
+  "opening_balance_bank": 2500000,
+  "opening_balance_books": 2500000,
+  "match_window_days": 3,
+  "post_period_window_days": 10,
+  "loan": {"name": "Term loan", "outstanding_before_emi": 2800000, "annual_rate": 0.11, "emi_principal": 100000},
+  "bank_keywords": {
+    "bank_charges": ["SERVICE CHARGES", "CHARGES"],
+    "loan_emi": ["LOAN EMI", "EMI DR"]
+  }
+}
