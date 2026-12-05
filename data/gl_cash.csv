@@ -1,0 +1,155 @@
+posting_date,voucher,voucher_type,party,reference,narration,debit,credit
+2026-10-01,BP-0039,Payment,Employees,SAL-SEP,Salaries for September 2026 paid,,482000
+2026-10-01,BP-0046,Payment,Sri Lakshmi Estates,SLE/RENT/10,Warehouse rent Oct-26,,162000
+2026-10-01,BP-0080,Payment,Shield General Insurance Co Ltd,SGI/POL/88213,Stock & property insurance - annual premium (1 Oct 26 - 30 Sep 27),,141600
+2026-10-02,BP-0001,Payment,Kolhapur Agro Parts,KA/08/215,Paid Kolhapur Agro Parts against KA/08/215,,291690
+2026-10-02,CV-0001,Contra,,PC-10,Cash withdrawn for petty cash,,20000
+2026-10-03,BR-0001,Receipt,Vizag Marine Services Pvt Ltd,STS/26-27/0216,Received from Vizag Marine Services Pvt Ltd against STS/26-27/0216,537962,
+2026-10-05,BP-0041,Payment,K. Ravi Kumar (Sales Agent),KRK/SEP,Paid K. Ravi Kumar (Sales Agent) against KRK/SEP,,39200
+2026-10-05,BR-0002,Receipt,Kurnool Power Equipments,STS/26-27/0218,Received from Kurnool Power Equipments against STS/26-27/0218,473062,
+2026-10-07,BP-0042,Payment,Annapurna Caterers,AC/SEP/26,Paid Annapurna Caterers against AC/SEP/26,,26250
+2026-10-07,BP-0043,Payment,Income Tax Dept,CHL-SEP,TDS for September 2026 deposited (Challan 281),,43600
+2026-10-10,BP-0040,Payment,"Rao & Associates, Chartered Accountants",RA/SEP/26,"Paid Rao & Associates, Chartered Accountants against RA/SEP/26",,32400
+2026-10-10,BP-0050,Payment,FiberNet Broadband Pvt Ltd,FN/10/26,Broadband charges,,4130
+2026-10-12,BP-0045,Payment,State Electricity Distribution Co,ELEC-SEP,Electricity bill Sep-26 paid (accrued at 30 Sep),,44200
+2026-10-12,BR-0003,Receipt,Warangal Agro Machinery,STS/26-27/0219,Received from Warangal Agro Machinery against STS/26-27/0219,512085,
+2026-10-13,BP-0004,Payment,Rajkot Fasteners Co,RF/09/503,Paid Rajkot Fasteners Co against RF/09/503,,552594
+2026-10-15,BP-0007,Payment,Shree Balaji Tools Distributors,SB/09/103,Paid Shree Balaji Tools Distributors against SB/09/103,,233050
+2026-10-15,BR-0004,Receipt,Warangal Agro Machinery,STS/26-27/0220,Received from Warangal Agro Machinery against STS/26-27/0220,582330,
+2026-10-15,BR-0016,Receipt,Apex Fabricators Pvt Ltd,STS/26-27/0233,Received from Apex Fabricators Pvt Ltd against STS/26-27/0233,274822,
+2026-10-15,BR-0017,Receipt,Apex Fabricators Pvt Ltd,STS/26-27/0234,Received from Apex Fabricators Pvt Ltd against STS/26-27/0234,206500,
+2026-10-16,BP-0010,Payment,Deccan Rubber Products,DR/09/561,Paid Deccan Rubber Products against DR/09/561,,508698
+2026-10-16,BR-0009,Receipt,Kurnool Power Equipments,STS/26-27/0225,Received from Kurnool Power Equipments against STS/26-27/0225,260072,
+2026-10-17,BR-0007,Receipt,Warangal Agro Machinery,STS/26-27/0223,Received from Warangal Agro Machinery against STS/26-27/0223,317415,
+2026-10-17,BR-0008,Receipt,Vizag Marine Services Pvt Ltd,STS/26-27/0224,Received from Vizag Marine Services Pvt Ltd against STS/26-27/0224,447338,
+2026-10-19,BP-0002,Payment,Kolhapur Agro Parts,KA/09/997,Paid Kolhapur Agro Parts against KA/09/997,,465465
+2026-10-20,BP-0044,Payment,GST Dept,GST-SEP,GST for September 2026 paid (GSTR-3B),,320000
+2026-10-20,BR-0025,Receipt,Apex Fabricators Pvt Ltd,STS/26-27/0242,Received from Apex Fabricators Pvt Ltd against STS/26-27/0242,376066,
+2026-10-21,BP-0003,Payment,Ludhiana Hand Tools Pvt Ltd,LH/09/597,Paid Ludhiana Hand Tools Pvt Ltd against LH/09/597,,336890
+2026-10-22,BP-0051,Payment,Swift Cargo Movers Pvt Ltd,SCM/10/31,Paid Swift Cargo Movers Pvt Ltd against SCM/10/31,,50900
+2026-10-24,BP-0011,Payment,Bharat Bearings Agency,BB/09/515,Paid Bharat Bearings Agency against BB/09/515,,602508
+2026-10-24,BR-0005,Receipt,Chennai Conveyor Systems Pvt Ltd,STS/26-27/0221,Received from Chennai Conveyor Systems Pvt Ltd against STS/26-27/0221 (TDS u/s 194Q Rs 486),573584,
+2026-10-26,BR-0013,Receipt,Bidar Steel Structures,STS/26-27/0230,Received from Bidar Steel Structures against STS/26-27/0230,476248,
+2026-10-26,BR-0018,Receipt,Nalgonda Precision Castings Pvt Ltd,STS/26-27/0235,Received from Nalgonda Precision Castings Pvt Ltd against STS/26-27/0235,497960,
+2026-10-27,BP-0006,Payment,Ludhiana Hand Tools Pvt Ltd,LH/09/262,Paid Ludhiana Hand Tools Pvt Ltd against LH/09/262,,641920
+2026-10-27,BP-0052,Payment,Swift Cargo Movers Pvt Ltd,SCM/10/32,Paid Swift Cargo Movers Pvt Ltd against SCM/10/32,,52014
+2026-10-28,BR-0022,Receipt,Hitech City Facilities LLP,STS/26-27/0239,Received from Hitech City Facilities LLP against STS/26-27/0239,546694,
+2026-10-29,BP-0005,Payment,Kolhapur Agro Parts,KA/09/125,Paid Kolhapur Agro Parts against KA/09/125,,195405
+2026-10-29,BR-0012,Receipt,Warangal Agro Machinery,STS/26-27/0229,Received from Warangal Agro Machinery against STS/26-27/0229,515235,
+2026-10-30,BP-0008,Payment,Ludhiana Hand Tools Pvt Ltd,LH/09/603,Paid Ludhiana Hand Tools Pvt Ltd against LH/09/603,,349634
+2026-10-30,BP-0009,Payment,Coimbatore Pump Industries Pvt Ltd,CP/09/797,Paid Coimbatore Pump Industries Pvt Ltd against CP/09/797,,252284
+2026-10-30,BP-0012,Payment,Deccan Rubber Products,DR/09/409,Paid Deccan Rubber Products against DR/09/409,,522740
+2026-10-30,BR-0006,Receipt,Medak Auto Components Pvt Ltd,STS/26-27/0222,Received from Medak Auto Components Pvt Ltd against STS/26-27/0222 (TDS u/s 194Q Rs 404),476788,
+2026-10-31,BP-0055,Payment,,BC-10,Bank charges,,590
+2026-10-31,BP-0056,Payment,Bank,EMI-10,Term loan EMI Oct-26,,127500
+2026-10-31,BR-0010,Receipt,Pune Hydraulics Pvt Ltd,STS/26-27/0226,Received from Pune Hydraulics Pvt Ltd against STS/26-27/0226,352584,
+2026-11-01,BP-0057,Payment,Sri Lakshmi Estates,SLE/RENT/11,Warehouse rent Nov-26,,162000
+2026-11-01,BP-0058,Payment,Employees,SAL-OCT,Salaries for October 2026 paid,,482000
+2026-11-02,BP-0013,Payment,Shree Balaji Tools Distributors,SB/09/844,Paid Shree Balaji Tools Distributors against SB/09/844,,574424
+2026-11-02,BP-0038,Payment,Shree Balaji Tools Distributors,SB/09/844,Paid Shree Balaji Tools Distributors against SB/09/844,,574424
+2026-11-02,CV-0002,Contra,,PC-11,Cash withdrawn for petty cash,,20000
+2026-11-03,BR-0019,Receipt,Godavari Engineering Works,STS/26-27/0236,Received from Godavari Engineering Works against STS/26-27/0236,361434,
+2026-11-04,BR-0033,Receipt,Hitech City Facilities LLP,STS/26-27/0250,Received from Hitech City Facilities LLP against STS/26-27/0250,345268,
+2026-11-04,BR-0034,Receipt,Hitech City Facilities LLP,STS/26-27/0251,Received from Hitech City Facilities LLP against STS/26-27/0251,561680,
+2026-11-05,BP-0014,Payment,Shree Balaji Tools Distributors,SB/10/183,Paid Shree Balaji Tools Distributors against SB/10/183,,322140
+2026-11-05,BP-0048,Payment,K. Ravi Kumar (Sales Agent),KRK/OCT,Paid K. Ravi Kumar (Sales Agent) against KRK/OCT,,39200
+2026-11-05,BP-0053,Payment,Swift Cargo Movers Pvt Ltd,SCM/10/33,Paid Swift Cargo Movers Pvt Ltd against SCM/10/33,,67500
+2026-11-05,BR-0011,Receipt,Pune Hydraulics Pvt Ltd,STS/26-27/0228,Received from Pune Hydraulics Pvt Ltd against STS/26-27/0228,444034,
+2026-11-06,BP-0084,Payment,Hyderabad Electricals & Repairs,HER/566,Paid Hyderabad Electricals & Repairs against HER/566,,54044
+2026-11-06,BR-0035,Receipt,Nalgonda Precision Castings Pvt Ltd,STS/26-27/0252,Received from Nalgonda Precision Castings Pvt Ltd against STS/26-27/0252,467634,
+2026-11-07,BP-0016,Payment,Nashik Valve Works,NV/10/661,Paid Nashik Valve Works against NV/10/661,,344914
+2026-11-07,BP-0049,Payment,Annapurna Caterers,AC/OCT/26,Paid Annapurna Caterers against AC/OCT/26,,26250
+2026-11-07,BP-0069,Payment,Income Tax Dept,CHL-10,TDS for October 2026 deposited (Challan 281),,60833
+2026-11-08,BP-0070,Payment,State Electricity Distribution Co,ELEC-10,Electricity bill Oct-26,,46100
+2026-11-09,BR-0014,Receipt,Medak Auto Components Pvt Ltd,STS/26-27/0231,Received from Medak Auto Components Pvt Ltd against STS/26-27/0231 (TDS u/s 194Q Rs 285),335661,
+2026-11-09,BR-0015,Receipt,Pune Hydraulics Pvt Ltd,STS/26-27/0232,Received from Pune Hydraulics Pvt Ltd against STS/26-27/0232,265028,
+2026-11-09,BR-0032,Receipt,Nalgonda Precision Castings Pvt Ltd,STS/26-27/0249,Received from Nalgonda Precision Castings Pvt Ltd against STS/26-27/0249,566046,
+2026-11-10,BP-0047,Payment,"Rao & Associates, Chartered Accountants",RA/OCT/26,"Paid Rao & Associates, Chartered Accountants against RA/OCT/26",,32400
+2026-11-10,BP-0062,Payment,FiberNet Broadband Pvt Ltd,FN/11/26,Broadband charges,,4130
+2026-11-10,BR-0021,Receipt,Vizag Marine Services Pvt Ltd,STS/26-27/0238,Received from Vizag Marine Services Pvt Ltd against STS/26-27/0238,556488,
+2026-11-10,BR-0047,Receipt,Hitech City Facilities LLP,STS/26-27/0264,Received from Hitech City Facilities LLP against STS/26-27/0264,542564,
+2026-11-11,BP-0017,Payment,Nashik Valve Works,NV/10/783,Paid Nashik Valve Works against NV/10/783,,331934
+2026-11-11,BP-0054,Payment,Swift Cargo Movers Pvt Ltd,SCM/10/34,Paid Swift Cargo Movers Pvt Ltd against SCM/10/34,,63440
+2026-11-13,BR-0023,Receipt,Kurnool Power Equipments,STS/26-27/0240,Received from Kurnool Power Equipments against STS/26-27/0240,376656,
+2026-11-15,BP-0018,Payment,Deccan Rubber Products,DR/10/534,Paid Deccan Rubber Products against DR/10/534,,329692
+2026-11-15,BP-0081,Payment,Ledgerly Cloud Software Pvt Ltd,LCS/INV/2291,Accounting software - annual subscription (15 Nov 26 - 14 Nov 27),,70800
+2026-11-16,BP-0019,Payment,Shree Balaji Tools Distributors,SB/10/479,Paid Shree Balaji Tools Distributors against SB/10/479,,458902
+2026-11-18,BP-0020,Payment,Bharat Bearings Agency,BB/10/332,Paid Bharat Bearings Agency against BB/10/332,,542092
+2026-11-18,BP-0021,Payment,Shree Balaji Tools Distributors,SB/10/604,Paid Shree Balaji Tools Distributors against SB/10/604,,389872
+2026-11-18,BP-0063,Payment,Swift Cargo Movers Pvt Ltd,SCM/11/31,Paid Swift Cargo Movers Pvt Ltd against SCM/11/31,,53128
+2026-11-18,BP-0083,Payment,Srinivas Murthy (Consultant),SM/2026/14,Paid Srinivas Murthy (Consultant) against SM/2026/14,,75000
+2026-11-18,BR-0036,Receipt,Vizag Marine Services Pvt Ltd,STS/26-27/0253,Received from Vizag Marine Services Pvt Ltd against STS/26-27/0253,289218,
+2026-11-18,BR-0044,Receipt,Secunderabad Pump Works,STS/26-27/0261,Received from Secunderabad Pump Works against STS/26-27/0261,263730,
+2026-11-19,BR-0042,Receipt,Bidar Steel Structures,STS/26-27/0259,Received from Bidar Steel Structures against STS/26-27/0259,302434,
+2026-11-20,BP-0088,Payment,GST Dept,GST-10,GST for October 2026 paid (GSTR-3B),,953138
+2026-11-20,BR-0024,Receipt,Godavari Engineering Works,STS/26-27/0241,Received from Godavari Engineering Works against STS/26-27/0241,480968,
+2026-11-20,BR-0026,Receipt,Godavari Engineering Works,STS/26-27/0243,Received from Godavari Engineering Works against STS/26-27/0243,436718,
+2026-11-21,BP-0015,Payment,Kolhapur Agro Parts,KA/10/363,Paid Kolhapur Agro Parts against KA/10/363,,224700
+2026-11-21,BR-0048,Receipt,Hitech City Facilities LLP,STS/26-27/0265,Received from Hitech City Facilities LLP against STS/26-27/0265,217946,
+2026-11-23,BR-0020,Receipt,Medak Auto Components Pvt Ltd,STS/26-27/0237,Received from Medak Auto Components Pvt Ltd against STS/26-27/0237 (TDS u/s 194Q Rs 471),555191,
+2026-11-24,BR-0030,Receipt,Bidar Steel Structures,STS/26-27/0247,Received from Bidar Steel Structures against STS/26-27/0247,339132,
+2026-11-24,BR-0046,Receipt,Apex Fabricators Pvt Ltd,STS/26-27/0263,Received from Apex Fabricators Pvt Ltd against STS/26-27/0263,228330,
+2026-11-24,BR-0049,Receipt,Secunderabad Pump Works,STS/26-27/0266,Received from Secunderabad Pump Works against STS/26-27/0266,618320,
+2026-11-25,BP-0022,Payment,Deccan Rubber Products,DR/10/134,Paid Deccan Rubber Products against DR/10/134,,512120
+2026-11-25,BP-0064,Payment,Swift Cargo Movers Pvt Ltd,SCM/11/32,Paid Swift Cargo Movers Pvt Ltd against SCM/11/32,,62628
+2026-11-26,BR-0029,Receipt,Bidar Steel Structures,STS/26-27/0246,Received from Bidar Steel Structures against STS/26-27/0246,462560,
+2026-11-29,BP-0024,Payment,Deccan Rubber Products,DR/10/446,Paid Deccan Rubber Products against DR/10/446,,656080
+2026-11-30,BP-0067,Payment,,BC-11,Bank charges,,708
+2026-11-30,BP-0068,Payment,Bank,EMI-11,Term loan EMI Nov-26,,126583
+2026-11-30,BR-0028,Receipt,Medak Auto Components Pvt Ltd,STS/26-27/0245,Received from Medak Auto Components Pvt Ltd against STS/26-27/0245 (TDS u/s 194Q Rs 305),359123,
+2026-12-01,BP-0071,Payment,Sri Lakshmi Estates,SLE/RENT/12,Warehouse rent Dec-26,,162000
+2026-12-01,BP-0072,Payment,Employees,SAL-NOV,Salaries for November 2026 paid,,482000
+2026-12-01,BR-0027,Receipt,Pune Hydraulics Pvt Ltd,STS/26-27/0244,Received from Pune Hydraulics Pvt Ltd against STS/26-27/0244,576784,
+2026-12-01,BR-0031,Receipt,Medak Auto Components Pvt Ltd,STS/26-27/0248,Received from Medak Auto Components Pvt Ltd against STS/26-27/0248 (TDS u/s 194Q Rs 558),657528,
+2026-12-02,BP-0082,Payment,TechZone Systems,TZ/1182,Paid TechZone Systems against TZ/1182,,212400
+2026-12-02,CV-0003,Contra,,PC-12,Cash withdrawn for petty cash,,20000
+2026-12-03,BP-0065,Payment,Swift Cargo Movers Pvt Ltd,SCM/11/33,Paid Swift Cargo Movers Pvt Ltd against SCM/11/33,,56294
+2026-12-03,BR-0055,Receipt,Nalgonda Precision Castings Pvt Ltd,STS/26-27/0272,Received from Nalgonda Precision Castings Pvt Ltd against STS/26-27/0272,412292,
+2026-12-05,BP-0060,Payment,K. Ravi Kumar (Sales Agent),KRK/NOV,Paid K. Ravi Kumar (Sales Agent) against KRK/NOV,,39200
+2026-12-05,BR-0040,Receipt,Pune Hydraulics Pvt Ltd,STS/26-27/0257,Received from Pune Hydraulics Pvt Ltd against STS/26-27/0257,284026,
+2026-12-07,BP-0061,Payment,Annapurna Caterers,AC/NOV/26,Paid Annapurna Caterers against AC/NOV/26,,26250
+2026-12-07,BR-0041,Receipt,Vizag Marine Services Pvt Ltd,STS/26-27/0258,Received from Vizag Marine Services Pvt Ltd against STS/26-27/0258,596018,
+2026-12-08,BP-0023,Payment,Ludhiana Hand Tools Pvt Ltd,LH/10/812,Paid Ludhiana Hand Tools Pvt Ltd against LH/10/812,,291342
+2026-12-08,BP-0026,Payment,Shree Balaji Tools Distributors,SB/11/530,Paid Shree Balaji Tools Distributors against SB/11/530,,256060
+2026-12-08,BP-0066,Payment,Swift Cargo Movers Pvt Ltd,SCM/11/34,Paid Swift Cargo Movers Pvt Ltd against SCM/11/34,,68266
+2026-12-08,BP-0079,Payment,State Electricity Distribution Co,ELEC-11,Electricity bill Nov-26,,45300
+2026-12-08,BR-0038,Receipt,Pune Hydraulics Pvt Ltd,STS/26-27/0255,Received from Pune Hydraulics Pvt Ltd against STS/26-27/0255,428458,
+2026-12-08,BR-0060,Receipt,Secunderabad Pump Works,STS/26-27/0281,Received from Secunderabad Pump Works against STS/26-27/0281,249806,
+2026-12-09,BR-0039,Receipt,Pune Hydraulics Pvt Ltd,STS/26-27/0256,Received from Pune Hydraulics Pvt Ltd against STS/26-27/0256,316476,
+2026-12-10,BP-0073,Payment,FiberNet Broadband Pvt Ltd,FN/12/26,Broadband charges,,4130
+2026-12-10,BR-0061,Receipt,Hitech City Facilities LLP,STS/26-27/0282,Received from Hitech City Facilities LLP against STS/26-27/0282,428694,
+2026-12-11,BP-0029,Payment,Shree Balaji Tools Distributors,SB/11/505,Paid Shree Balaji Tools Distributors against SB/11/505,,682630
+2026-12-12,BP-0030,Payment,Bharat Bearings Agency,BB/11/302,Paid Bharat Bearings Agency against BB/11/302,,516604
+2026-12-12,BP-0078,Payment,Income Tax Dept,CHL-11,TDS for November 2026 deposited (Challan 281),,60944
+2026-12-12,BR-0045,Receipt,Bidar Steel Structures,STS/26-27/0262,Received from Bidar Steel Structures against STS/26-27/0262,375594,
+2026-12-14,BR-0043,Receipt,Bidar Steel Structures,STS/26-27/0260,Received from Bidar Steel Structures against STS/26-27/0260,237062,
+2026-12-14,BR-0051,Receipt,Bidar Steel Structures,STS/26-27/0268,Received from Bidar Steel Structures against STS/26-27/0268,605458,
+2026-12-14,BR-0052,Receipt,Godavari Engineering Works,STS/26-27/0269,Received from Godavari Engineering Works against STS/26-27/0269,492532,
+2026-12-15,BR-0053,Receipt,Vizag Marine Services Pvt Ltd,STS/26-27/0270,Received from Vizag Marine Services Pvt Ltd against STS/26-27/0270,392468,
+2026-12-15,BR-0065,Receipt,R. Prasad,CAR-SALE,Sale of old company car,250000,
+2026-12-16,BP-0031,Payment,Rajkot Fasteners Co,RF/11/517,Paid Rajkot Fasteners Co against RF/11/517,,416186
+2026-12-16,BP-0032,Payment,Bharat Bearings Agency,BB/11/916,Paid Bharat Bearings Agency against BB/11/916,,665756
+2026-12-16,BP-0087,Payment,Metro Stationers,MS/7781,Office pantry & stationery - bulk order,,22000
+2026-12-16,BR-0050,Receipt,Medak Auto Components Pvt Ltd,STS/26-27/0267,Received from Medak Auto Components Pvt Ltd against STS/26-27/0267 (TDS u/s 194Q Rs 491),578417,
+2026-12-17,BP-0033,Payment,Shree Balaji Tools Distributors,SB/11/399,Paid Shree Balaji Tools Distributors against SB/11/399,,418310
+2026-12-18,BP-0074,Payment,Swift Cargo Movers Pvt Ltd,SCM/12/32,Paid Swift Cargo Movers Pvt Ltd against SCM/12/32,,65146
+2026-12-19,BR-0056,Receipt,Vizag Marine Services Pvt Ltd,STS/26-27/0273,Received from Vizag Marine Services Pvt Ltd against STS/26-27/0273,421378,
+2026-12-20,BP-0034,Payment,Deccan Rubber Products,DR/11/164,Paid Deccan Rubber Products against DR/11/164,,365564
+2026-12-20,BP-0089,Payment,GST Dept,GST-11,GST for November 2026 paid (GSTR-3B),,287914
+2026-12-22,BP-0086,Payment,Sunway Holidays,SWH/2212,Travel - Goa trip package (Sunway Holidays),,65000
+2026-12-23,BP-0025,Payment,Kolhapur Agro Parts,KA/11/835,Paid Kolhapur Agro Parts against KA/11/835,,388605
+2026-12-23,BP-0085,Payment,Hyderabad Electricals & Repairs,HER/611,Paid Hyderabad Electricals & Repairs against HER/611,,25960
+2026-12-23,BR-0058,Receipt,Godavari Engineering Works,STS/26-27/0275,Received from Godavari Engineering Works against STS/26-27/0275,331698,
+2026-12-24,BP-0035,Payment,Nashik Valve Works,NV/11/616,Paid Nashik Valve Works against NV/11/616,,343380
+2026-12-24,BR-0059,Receipt,Warangal Agro Machinery,STS/26-27/0278,Received from Warangal Agro Machinery against STS/26-27/0278,276885,
+2026-12-25,BP-0027,Payment,Ludhiana Hand Tools Pvt Ltd,LH/11/471,Paid Ludhiana Hand Tools Pvt Ltd against LH/11/471,,666700
+2026-12-26,BP-0028,Payment,Coimbatore Pump Industries Pvt Ltd,CP/11/798,Paid Coimbatore Pump Industries Pvt Ltd against CP/11/798,,333114
+2026-12-27,BP-0075,Payment,Swift Cargo Movers Pvt Ltd,SCM/12/33,Paid Swift Cargo Movers Pvt Ltd against SCM/12/33,,66306
+2026-12-28,BR-0064,Receipt,Nalgonda Precision Castings Pvt Ltd,STS/26-27/0294,Received from Nalgonda Precision Castings Pvt Ltd against STS/26-27/0294,373942,
+2026-12-30,BP-0059,Payment,"Rao & Associates, Chartered Accountants",RA/NOV/26,"Paid Rao & Associates, Chartered Accountants against RA/NOV/26",,32400
+2026-12-30,BR-0054,Receipt,Medak Auto Components Pvt Ltd,STS/26-27/0271,Received from Medak Auto Components Pvt Ltd against STS/26-27/0271 (TDS u/s 194Q Rs 476),560850,
+2026-12-31,BP-0036,Payment,Bharat Bearings Agency,BB/12/169,Paid Bharat Bearings Agency against BB/12/169,,235764
+2026-12-31,BP-0037,Payment,Shree Balaji Tools Distributors,SB/12/310,Paid Shree Balaji Tools Distributors against SB/12/310,,566282
+2026-12-31,BR-0057,Receipt,Medak Auto Components Pvt Ltd,STS/26-27/0274,Received from Medak Auto Components Pvt Ltd against STS/26-27/0274 (TDS u/s 194Q Rs 242),284964,
+2026-12-31,BR-0062,Receipt,Bidar Steel Structures,STS/26-27/0286,Received from Bidar Steel Structures against STS/26-27/0286,529702,
+2026-12-31,BR-0063,Receipt,Apex Fabricators Pvt Ltd,STS/26-27/0287,Received from Apex Fabricators Pvt Ltd against STS/26-27/0287,405330,
