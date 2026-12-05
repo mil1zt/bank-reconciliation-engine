@@ -48,9 +48,3 @@ output/                     bank_reconciliation.xlsx, matches.csv, reconciling_i
 
 *The company, parties and figures are fictional (simulated data). The ledger comes from my [quarter-end close project](https://github.com/mil1zt/accounting-portfolio/tree/main/P1-Quarter-End-Close), where the same reconciliation was done by hand. The engine's result agrees with it to the rupee.*
 
-## Related projects
-
-- [Finance Data Mart in SQL](https://github.com/mil1zt/finance-data-mart-sql)
-- [Payments Settlement Reconciliation (Python + SQL)](https://github.com/mil1zt/payments-settlement-reconciliation)
-- [MIS Dashboard in Power BI](https://github.com/mil1zt/power-bi-mis-dashboard)
-- [Accounting portfolio: close, GST/TDS and audit working papers in Excel](https://github.com/mil1zt/accounting-portfolio)
